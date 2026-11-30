@@ -1,6 +1,6 @@
 {
-  "versi": "0.2.32",
-  "zip": "https://alvisya.my.id/browser/alb-pembaruan-0.2.32.zip",
-  "sha256": "151fe2e6ea4033f40c8c26f5b56a43360ad015c748c5a9d384a2de1ae41ca29e",
-  "catatan": "Menu Cetak surat juga di daftar pasien."
+  "versi": "0.2.33",
+  "zip": "https://alvisya.my.id/browser/alb-pembaruan-0.2.33.zip",
+  "sha256": "8d1b912c2c2049a91fdcbb4df689221ef72f2970eede312ea1ee1c1d127482a4",
+  "catatan": "Beban ke C-CARE dikurangi; cetak sedikit lebih cepat."
 }
