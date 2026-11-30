@@ -1,6 +1,6 @@
 {
-  "versi": "0.2.30",
-  "zip": "https://alvisya.my.id/browser/alb-pembaruan-0.2.30.zip",
-  "sha256": "b83495a22095d4179c7687dc9835f3b3338a1082ffac4f608e735132011738e5",
-  "catatan": "Jendela Cetak lebih kecil dan sederhana."
+  "versi": "0.2.31",
+  "zip": "https://alvisya.my.id/browser/alb-pembaruan-0.2.31.zip",
+  "sha256": "09dda1ae3815a51d9a8d08cd8ea24a232ba9324c599ff20bc7ac803d34b0403c",
+  "catatan": "Menu Cetak: Surat Sakit, Berobat, Sehat; printer terakhir diingat."
 }
