@@ -1,6 +1,6 @@
 {
-  "versi": "0.2.31",
-  "zip": "https://alvisya.my.id/browser/alb-pembaruan-0.2.31.zip",
-  "sha256": "09dda1ae3815a51d9a8d08cd8ea24a232ba9324c599ff20bc7ac803d34b0403c",
-  "catatan": "Menu Cetak: Surat Sakit, Berobat, Sehat; printer terakhir diingat."
+  "versi": "0.2.32",
+  "zip": "https://alvisya.my.id/browser/alb-pembaruan-0.2.32.zip",
+  "sha256": "151fe2e6ea4033f40c8c26f5b56a43360ad015c748c5a9d384a2de1ae41ca29e",
+  "catatan": "Menu Cetak surat juga di daftar pasien."
 }
