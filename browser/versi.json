@@ -1,6 +1,6 @@
 {
-  "versi": "0.2.33",
-  "zip": "https://alvisya.my.id/browser/alb-pembaruan-0.2.33.zip",
-  "sha256": "8d1b912c2c2049a91fdcbb4df689221ef72f2970eede312ea1ee1c1d127482a4",
-  "catatan": "Beban ke C-CARE dikurangi; cetak sedikit lebih cepat."
+  "versi": "0.2.34",
+  "zip": "https://alvisya.my.id/browser/alb-pembaruan-0.2.34.zip",
+  "sha256": "f3b5975e8ce1bad24d1dfe76e4a6dc8f1358a1ee34c8182c85c97fdeab838f3d",
+  "catatan": "Cetak bisa nebeng Pos Cetak perawat."
 }
