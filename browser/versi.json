@@ -1,6 +1,6 @@
 {
-  "versi": "0.2.34",
-  "zip": "https://alvisya.my.id/browser/alb-pembaruan-0.2.34.zip",
-  "sha256": "f3b5975e8ce1bad24d1dfe76e4a6dc8f1358a1ee34c8182c85c97fdeab838f3d",
-  "catatan": "Cetak bisa nebeng Pos Cetak perawat."
+  "versi": "0.2.35",
+  "zip": "https://alvisya.my.id/browser/alb-pembaruan-0.2.35.zip",
+  "sha256": "c2d078a0c7ca2421044eb88425b2c634328a42cf44b60a3cd220be9f450ae079",
+  "catatan": "Surat Sakit: atur tanggal dan lama sakit langsung dari menu Cetak."
 }
